@@ -1,4 +1,4 @@
-Tamatebako is a framework for faster WordPress theme development. Tamatebako do not have its own GitHub repository but included in [NokoNoko Starter Theme](https://github.com/turtlepod/nokonoko/) for easier development and also to give examples in how to use the framework.
+Tamatebako is a framework for faster WordPress theme development. Tamatebako do not have its own GitHub repository but included in [NokoNoko Starter Theme](https://github.com/turtlepod/nokonoko/) for easier development and also as examples in how to use the framework.
 
 Unlike other framework, Tamatebako is lack of action and filter hooks and not extendable. It is using "use it or build your own" approach for each of it's features.
 
