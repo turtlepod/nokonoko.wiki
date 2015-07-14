@@ -4,6 +4,10 @@ Unlike other framework, Tamatebako is lack of action and filter hooks and not ex
 
 Tamatebako used to be a sidekick for [Hybrid Core Framework](http://themehybrid.com/hybrid-core) but since version 3.0.0 it's now a standalone framework. Several of Hybrid Core features forked and included in Tamatebako such as [Theme Layouts](http://themehybrid.com/docs/theme-layouts) and Post Formats setup.
 
+**Usage**
+
+NokoNoko and Tamatebako currently used internally at Genbu Media but and no support is provided for public.
+
 **About the name**
 
 Tamatebako is a pandora-like box from Japanese legend Urashima Taro, a fisherman who rescues a turtle.<br />
