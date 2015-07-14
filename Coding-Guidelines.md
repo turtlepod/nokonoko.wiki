@@ -4,7 +4,7 @@ All customizer setting need to be using `refresh` transport method and not using
 
 ## Folder Structure
 
-If a feature require more than one file, it should have a dedicated folder.
+If a feature require more than one file (including assets files), it should have a dedicated folder.
 
 ## Action and Filter Hooks
 
